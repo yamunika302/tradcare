@@ -1,0 +1,47 @@
+.introduction-page {
+  max-width: 900px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+  padding: 20px;
+}
+
+.introduction-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.introduction-page h3 {
+  margin-top: 30px;
+  color: #333;
+}
+
+.introduction-page ul {
+  margin: 15px 0;
+  padding-left: 40px;
+}
+
+.introduction-page li {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .introduction-page {
+    max-width: 100%;
+    padding: 20px 15px;
+  }
+
+  .introduction-page h1 {
+    font-size: 22px;
+  }
+
+  .introduction-page h3 {
+    font-size: 18px;
+  }
+
+  .introduction-page {
+    font-size: 15px;
+  }
+}

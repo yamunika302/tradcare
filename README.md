@@ -1,1 +1,1 @@
-# inter-diploma
+The Traditiona Healthcare Practices
